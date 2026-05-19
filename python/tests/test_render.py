@@ -105,3 +105,12 @@ def test_render_svg_background_in_output(tmp_path, themes_dir):
     render_svg(grid, theme, str(out), fx_intensity=0.0)
     content = out.read_text(encoding="utf-8")
     assert "#000000" in content
+
+
+def test_public_api_imports():
+    from asc_art import convert, load_theme, list_themes, render_png, render_svg
+    assert callable(convert)
+    assert callable(load_theme)
+    assert callable(list_themes)
+    assert callable(render_png)
+    assert callable(render_svg)
