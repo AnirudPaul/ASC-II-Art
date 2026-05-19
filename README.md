@@ -11,6 +11,8 @@ Convert images and live webcam feeds into themed ASCII art — Matrix, Cyberpunk
 asc-art photo.jpg -o out.png --theme matrix
 ```
 
+> **First-time GitHub Pages setup:** In repo Settings → Pages, set Source to "GitHub Actions". The `deploy-web` workflow takes over from there.
+
 See [SPEC.md](SPEC.md) for the algorithm and [docs/superpowers/specs/](docs/superpowers/specs/) for design notes.
 
 ## Roadmap
