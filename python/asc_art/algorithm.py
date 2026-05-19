@@ -27,3 +27,51 @@ def cell_luminance_and_color(
         0.299 * color[..., 0] + 0.587 * color[..., 1] + 0.114 * color[..., 2]
     ).astype(np.uint8)
     return lum, color
+
+
+SOBEL_X = np.array([[-1, 0, 1], [-2, 0, 2], [-1, 0, 1]], dtype=np.float32)
+SOBEL_Y = np.array([[-1, -2, -1], [0, 0, 0], [1, 2, 1]], dtype=np.float32)
+
+
+def _convolve2d_same(arr: np.ndarray, kernel: np.ndarray) -> np.ndarray:
+    """Plain 2D convolution with edge-padded borders. Pure numpy, no scipy.
+
+    Edge padding (replicating boundary values) is used so that uniform-color
+    regions produce zero gradient — avoiding false edges at image borders.
+    """
+    kh, kw = kernel.shape
+    pad_h, pad_w = kh // 2, kw // 2
+    padded = np.pad(arr, ((pad_h, pad_h), (pad_w, pad_w)), mode="edge")
+    out = np.zeros_like(arr, dtype=np.float32)
+    for i in range(kh):
+        for j in range(kw):
+            out += kernel[i, j] * padded[i : i + arr.shape[0], j : j + arr.shape[1]]
+    return out
+
+
+def sobel_per_cell(
+    gray: np.ndarray, cell_w: int, cell_h: int, W: int, H: int
+) -> tuple[np.ndarray, np.ndarray]:
+    """Run Sobel on the source grayscale image, aggregate per cell.
+
+    Returns (magnitude, angle_degrees) each shape (H, W).
+    For each cell, returns the gradient at the pixel with max magnitude inside it.
+    angle is in degrees in [0, 180).
+    """
+    gx = _convolve2d_same(gray.astype(np.float32), SOBEL_X)
+    gy = _convolve2d_same(gray.astype(np.float32), SOBEL_Y)
+    mag_full = np.sqrt(gx * gx + gy * gy)
+    angle_full = np.degrees(np.arctan2(gy, gx))
+    angle_full = np.mod(angle_full, 180.0)
+
+    cropped_mag = mag_full[: H * cell_h, : W * cell_w]
+    cropped_angle = angle_full[: H * cell_h, : W * cell_w]
+    mag_blocks = cropped_mag.reshape(H, cell_h, W, cell_w)
+    angle_blocks = cropped_angle.reshape(H, cell_h, W, cell_w)
+
+    flat = mag_blocks.transpose(0, 2, 1, 3).reshape(H, W, cell_h * cell_w)
+    flat_angle = angle_blocks.transpose(0, 2, 1, 3).reshape(H, W, cell_h * cell_w)
+    argmax = flat.argmax(axis=2)
+    mag = np.take_along_axis(flat, argmax[..., None], axis=2).squeeze(-1)
+    angle = np.take_along_axis(flat_angle, argmax[..., None], axis=2).squeeze(-1)
+    return mag, angle

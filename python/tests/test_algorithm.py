@@ -70,3 +70,28 @@ def test_luminance_pure_blue_uses_BT601_weights():
     img[..., 2] = 255
     lum, _ = cell_luminance_and_color(img, cell_w=2, cell_h=2, W=1, H=1)
     assert lum[0, 0] == 29
+
+
+from asc_art.algorithm import sobel_per_cell
+
+
+def test_sobel_solid_image_no_edges():
+    img = np.full((10, 10), 128, dtype=np.uint8)
+    mag, angle = sobel_per_cell(img, cell_w=5, cell_h=5, W=2, H=2)
+    assert mag.shape == (2, 2)
+    assert angle.shape == (2, 2)
+    assert np.all(mag == 0)
+
+
+def test_sobel_vertical_edge_detects_horizontal_gradient():
+    img = np.zeros((10, 10), dtype=np.uint8)
+    img[:, 5:] = 255
+    mag, angle = sobel_per_cell(img, cell_w=5, cell_h=5, W=2, H=2)
+    assert mag.max() > 100
+
+
+def test_sobel_horizontal_edge_detects_vertical_gradient():
+    img = np.zeros((10, 10), dtype=np.uint8)
+    img[5:, :] = 255
+    mag, angle = sobel_per_cell(img, cell_w=5, cell_h=5, W=2, H=2)
+    assert mag.max() > 100
