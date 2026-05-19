@@ -3,10 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ASC-Art</title>
+  <title>ASC-Art — Live ASCII Filter</title>
+  <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
-  <div id="app">Loading...</div>
+  <header>
+    <h1>ASC-Art</h1>
+    <nav>
+      <button id="mode-upload" class="mode-btn active">Upload</button>
+      <button id="mode-cam" class="mode-btn">Live Cam</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="stage">
+      <div id="dropzone" class="dropzone">
+        Drop an image here, or <label class="file-label">click to choose<input type="file" id="file-input" accept="image/*"/></label>.
+      </div>
+      <video id="cam-video" hidden autoplay playsinline muted></video>
+      <canvas id="output-canvas"></canvas>
+    </section>
+
+    <aside id="panel">
+      <h3>Theme</h3>
+      <div id="theme-picker" class="theme-picker"></div>
+
+      <h3>Resolution</h3>
+      <input type="range" id="slider-width" min="60" max="200" value="120" />
+      <span id="slider-width-val">120</span> cols
+
+      <h3>Edge sensitivity</h3>
+      <input type="range" id="slider-edge" min="0" max="100" value="50" />
+      <span id="slider-edge-val">0.50</span>
+
+      <h3>FX intensity</h3>
+      <input type="range" id="slider-fx" min="0" max="100" value="60" />
+      <span id="slider-fx-val">0.60</span>
+
+      <div class="actions">
+        <button id="btn-snapshot" hidden>Snapshot</button>
+        <button id="btn-save-png">Save PNG</button>
+        <button id="btn-save-svg">Save SVG</button>
+      </div>
+    </aside>
+  </main>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
