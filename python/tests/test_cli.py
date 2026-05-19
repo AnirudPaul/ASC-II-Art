@@ -31,3 +31,37 @@ def test_parser_list_themes_flag():
     parser = build_parser()
     args = parser.parse_args(["--list-themes"])
     assert args.list_themes is True
+
+
+import numpy as np
+from PIL import Image
+
+from asc_art.cli import main
+
+
+def test_cli_converts_jpg_to_png(tmp_path):
+    img_path = tmp_path / "test.jpg"
+    out_path = tmp_path / "out.png"
+    Image.fromarray(
+        np.full((200, 400, 3), 128, dtype=np.uint8)
+    ).save(img_path, "JPEG")
+
+    rc = main([str(img_path), "-o", str(out_path), "--theme", "matrix", "-w", "80"])
+    assert rc == 0
+    assert out_path.exists()
+    out_img = Image.open(out_path)
+    assert out_img.size[0] > 0
+
+
+def test_cli_converts_to_svg(tmp_path):
+    img_path = tmp_path / "test.png"
+    out_path = tmp_path / "out.svg"
+    Image.fromarray(
+        np.full((200, 400, 3), 200, dtype=np.uint8)
+    ).save(img_path, "PNG")
+
+    rc = main([str(img_path), "-o", str(out_path), "--theme", "cyberpunk", "-w", "80"])
+    assert rc == 0
+    assert out_path.exists()
+    content = out_path.read_text(encoding="utf-8")
+    assert "<svg" in content
