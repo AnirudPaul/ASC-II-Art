@@ -81,3 +81,23 @@ def test_cli_batch_directory(tmp_path):
     assert rc == 0
     assert out_dir.is_dir()
     assert len(list(out_dir.glob("*.png"))) == 3
+
+
+def test_cli_unknown_theme_exits_nonzero(tmp_path, capsys):
+    img_path = tmp_path / "x.png"
+    Image.fromarray(np.full((100, 100, 3), 100, dtype=np.uint8)).save(img_path, "PNG")
+    out = tmp_path / "out.png"
+    rc = main([str(img_path), "-o", str(out), "--theme", "doesnotexist"])
+    assert rc != 0
+    captured = capsys.readouterr()
+    assert "Unknown theme" in captured.out + captured.err
+
+
+def test_cli_invalid_width_rejected(tmp_path, capsys):
+    img_path = tmp_path / "x.png"
+    Image.fromarray(np.full((100, 100, 3), 100, dtype=np.uint8)).save(img_path, "PNG")
+    out = tmp_path / "out.png"
+    rc = main([str(img_path), "-o", str(out), "-w", "5"])
+    assert rc != 0
+    captured = capsys.readouterr()
+    assert "width" in captured.out + captured.err
