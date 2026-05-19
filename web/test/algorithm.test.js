@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { computeCellDims, cellLuminanceAndColor, sobelPerCell } from "../src/algorithm.js";
+import { computeCellDims, cellLuminanceAndColor, sobelPerCell, pickChar, pickColor, convert } from "../src/algorithm.js";
 
 describe("computeCellDims", () => {
   it("computes cell dims for square image at W=100", () => {
@@ -79,5 +79,46 @@ describe("sobelPerCell", () => {
     let maxMag = 0;
     for (const m of mag) if (m > maxMag) maxMag = m;
     expect(maxMag).toBeGreaterThan(100);
+  });
+});
+
+describe("pickChar", () => {
+  const ramp = " .:#@";
+  const edges = { "0": "-", "45": "/", "90": "|", "135": "\\" };
+
+  it("non-edge dark → sparsest", () => { expect(pickChar(0, false, 0, ramp, edges)).toBe(" "); });
+  it("non-edge bright → densest", () => { expect(pickChar(255, false, 0, ramp, edges)).toBe("@"); });
+  it("non-edge mid → middle", () => { expect(pickChar(128, false, 0, ramp, edges)).toBe(":"); });
+  it("edge 10° → 0 bucket", () => { expect(pickChar(200, true, 10, ramp, edges)).toBe("-"); });
+  it("edge 50° → 45 bucket", () => { expect(pickChar(200, true, 50, ramp, edges)).toBe("/"); });
+  it("edge 85° → 90 bucket", () => { expect(pickChar(200, true, 85, ramp, edges)).toBe("|"); });
+  it("edge 120° → 135 bucket", () => { expect(pickChar(200, true, 120, ramp, edges)).toBe("\\"); });
+  it("edge 170° wraps to 0 bucket", () => { expect(pickChar(200, true, 170, ramp, edges)).toBe("-"); });
+});
+
+describe("pickColor", () => {
+  it("monochrome returns foreground", () => {
+    expect(pickColor([50, 50, 50], "monochrome", "#00ff41", null)).toBe("#00ff41");
+  });
+  it("palette snaps to nearest", () => {
+    const palette = ["#ff0000", "#00ff00", "#0000ff"];
+    expect(pickColor([200, 30, 30], "palette", "#fff", palette)).toBe("#ff0000");
+  });
+});
+
+describe("convert", () => {
+  it("solid white returns grid with densest char everywhere", () => {
+    const theme = {
+      charset: { ramp: " .:#@", edges: { "0": "-", "45": "/", "90": "|", "135": "\\" } },
+      color: { mode: "monochrome", foreground: "#00ff41", palette: null },
+    };
+    const buf = new Uint8ClampedArray(40 * 40 * 4);
+    for (let i = 0; i < buf.length; i += 4) {
+      buf[i] = 255; buf[i+1] = 255; buf[i+2] = 255; buf[i+3] = 255;
+    }
+    const grid = convert(buf, 40, 40, theme, 4, 0);
+    expect(grid.length).toBe(2);
+    expect(grid[0].length).toBe(4);
+    expect(grid[0][0].char).toBe("@");
   });
 });

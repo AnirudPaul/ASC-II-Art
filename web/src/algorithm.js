@@ -113,3 +113,87 @@ export function sobelPerCell(pixels, sourceW, sourceH, cellW, cellH, W, H) {
   }
   return { mag, angle };
 }
+
+const BASE_EDGE_THRESHOLD = 80.0;
+
+export function pickChar(luminance, isEdge, angle, ramp, edges) {
+  if (isEdge) {
+    let a = ((angle % 180) + 180) % 180;
+    if (a < 22.5 || a >= 157.5) return edges["0"];
+    if (a < 67.5) return edges["45"];
+    if (a < 112.5) return edges["90"];
+    return edges["135"];
+  }
+  const n = ramp.length;
+  let idx = Math.floor((luminance / 256) * n);
+  if (idx < 0) idx = 0;
+  if (idx >= n) idx = n - 1;
+  return ramp[idx];
+}
+
+function hexToRgb(hex) {
+  const h = hex.replace("#", "");
+  return [
+    parseInt(h.slice(0, 2), 16),
+    parseInt(h.slice(2, 4), 16),
+    parseInt(h.slice(4, 6), 16),
+  ];
+}
+
+export function pickColor(rgb, mode, foreground, palette) {
+  if (mode === "monochrome") return foreground;
+  if (mode === "palette") {
+    if (!palette || palette.length === 0) {
+      throw new Error("palette mode requires non-empty palette");
+    }
+    let best = palette[0], bestDist = Infinity;
+    for (const entry of palette) {
+      const [r, g, b] = hexToRgb(entry);
+      const dr = rgb[0] - r, dg = rgb[1] - g, db = rgb[2] - b;
+      const d = dr * dr + dg * dg + db * db;
+      if (d < bestDist) {
+        best = entry;
+        bestDist = d;
+      }
+    }
+    return best;
+  }
+  throw new Error(`Unknown color mode: ${mode}`);
+}
+
+export function convert(pixels, sourceW, sourceH, theme, width, edgeSensitivity) {
+  const { cellW, cellH, H } = computeCellDims(sourceW, sourceH, width);
+  if (H === 0) {
+    throw new Error(`Image too small for width=${width}: yields zero rows`);
+  }
+  const { lum, color } = cellLuminanceAndColor(
+    pixels, sourceW, sourceH, cellW, cellH, width, H
+  );
+  const { mag, angle } = sobelPerCell(
+    pixels, sourceW, sourceH, cellW, cellH, width, H
+  );
+  const edgeThreshold = BASE_EDGE_THRESHOLD * (1 - edgeSensitivity);
+
+  const ramp = theme.charset.ramp;
+  const edges = theme.charset.edges;
+  const mode = theme.color.mode;
+  const fg = theme.color.foreground;
+  const palette = theme.color.palette;
+
+  const grid = [];
+  for (let y = 0; y < H; y++) {
+    const row = [];
+    for (let x = 0; x < width; x++) {
+      const i = y * width + x;
+      const isEdge = mag[i] > edgeThreshold;
+      const ch = pickChar(lum[i], isEdge, angle[i], ramp, edges);
+      const ci = i * 3;
+      const col = pickColor(
+        [color[ci], color[ci + 1], color[ci + 2]], mode, fg, palette
+      );
+      row.push({ char: ch, color: col });
+    }
+    grid.push(row);
+  }
+  return grid;
+}
