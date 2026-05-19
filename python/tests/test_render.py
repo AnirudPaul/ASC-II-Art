@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from asc_art.render import render_png
+from asc_art.render import render_png, render_svg
 
 
 def test_render_png_writes_file(tmp_path, themes_dir):
@@ -69,3 +69,39 @@ def test_render_png_scanlines_darkens_alternating_rows(tmp_path, themes_dir):
     a = np.array(Image.open(out).convert("RGB"))
     row_means = a.mean(axis=(1, 2))
     assert row_means.max() - row_means.min() > 20
+
+
+def test_render_svg_writes_file_with_text_elements(tmp_path, themes_dir):
+    theme = json.loads((themes_dir / "matrix.json").read_text(encoding="utf-8"))
+    grid = [
+        [{"char": "@", "color": "#00ff41"}, {"char": "#", "color": "#00ff41"}],
+    ]
+    out = tmp_path / "out.svg"
+    render_svg(grid, theme, str(out), fx_intensity=0.0)
+    assert out.exists()
+    content = out.read_text(encoding="utf-8")
+    assert content.startswith("<?xml")
+    assert "<svg" in content
+    assert "<text" in content
+    assert content.count("<text") == 2
+
+
+def test_render_svg_skips_space_chars(tmp_path, themes_dir):
+    theme = json.loads((themes_dir / "matrix.json").read_text(encoding="utf-8"))
+    grid = [
+        [{"char": " ", "color": "#00ff41"}, {"char": " ", "color": "#00ff41"}],
+        [{"char": "@", "color": "#00ff41"}, {"char": " ", "color": "#00ff41"}],
+    ]
+    out = tmp_path / "out.svg"
+    render_svg(grid, theme, str(out), fx_intensity=0.0)
+    content = out.read_text(encoding="utf-8")
+    assert content.count("<text") == 1
+
+
+def test_render_svg_background_in_output(tmp_path, themes_dir):
+    theme = json.loads((themes_dir / "matrix.json").read_text(encoding="utf-8"))
+    grid = [[{"char": "@", "color": "#00ff41"}]]
+    out = tmp_path / "out.svg"
+    render_svg(grid, theme, str(out), fx_intensity=0.0)
+    content = out.read_text(encoding="utf-8")
+    assert "#000000" in content
