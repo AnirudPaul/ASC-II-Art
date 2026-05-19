@@ -69,11 +69,12 @@ def render_png(
     if scan_cfg.get("enabled"):
         opacity = min(1.0, scan_cfg["opacity"] * fx_intensity)
         spacing = max(2, int(scan_cfg["spacing"]))
-        overlay = Image.new("RGB", (width_px, height_px), (0, 0, 0))
+        alpha_val = int(255 * opacity)
+        overlay = Image.new("RGBA", (width_px, height_px), (0, 0, 0, 0))
         odraw = ImageDraw.Draw(overlay)
         for y in range(0, height_px, spacing):
-            odraw.rectangle([0, y, width_px, y], fill=(0, 0, 0))
-        img = Image.blend(img, overlay, alpha=opacity)
+            odraw.rectangle([0, y, width_px, y], fill=(0, 0, 0, alpha_val))
+        img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
 
     chrom_cfg = postfx.get("chromatic_aberration", {})
     if chrom_cfg.get("enabled"):
