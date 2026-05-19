@@ -122,3 +122,76 @@ export function exportPNG(canvas, filename = "asc-art.png") {
     URL.revokeObjectURL(url);
   }, "image/png");
 }
+
+export function buildSVG(grid, theme, fxIntensity = 0.6) {
+  const rows = grid.length;
+  const cols = rows ? grid[0].length : 0;
+  const W = cols * CELL_W_PX;
+  const H = rows * CELL_H_PX;
+  const bg = theme.color.background;
+  const postfx = theme.postfx || {};
+
+  const parts = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" ` +
+      `viewBox="0 0 ${W} ${H}">`,
+    `<rect width="100%" height="100%" fill="${bg}"/>`,
+  ];
+
+  const glowEnabled = postfx.glow?.enabled && fxIntensity > 0;
+  if (glowEnabled) {
+    const r = postfx.glow.radius * fxIntensity;
+    parts.push(
+      `<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%">` +
+      `<feGaussianBlur stdDeviation="${r}" result="b"/>` +
+      `<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>` +
+      `</filter></defs>`
+    );
+  }
+  const groupAttr = glowEnabled ? ' filter="url(#glow)"' : "";
+  parts.push(
+    `<g font-family="JetBrains Mono, monospace" font-size="${CELL_H_PX - 4}" ` +
+    `dominant-baseline="hanging"${groupAttr}>`
+  );
+
+  const xmlEscape = (s) =>
+    s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+  for (let y = 0; y < rows; y++) {
+    for (let x = 0; x < cols; x++) {
+      const cell = grid[y][x];
+      if (cell.char === " ") continue;
+      parts.push(
+        `<text x="${x * CELL_W_PX}" y="${y * CELL_H_PX}" fill="${cell.color}">` +
+        `${xmlEscape(cell.char)}</text>`
+      );
+    }
+  }
+  parts.push("</g>");
+
+  if (postfx.scanlines?.enabled && fxIntensity > 0) {
+    const op = postfx.scanlines.opacity * fxIntensity;
+    const sp = Math.max(2, postfx.scanlines.spacing | 0);
+    parts.push(
+      `<defs><pattern id="scan" width="1" height="${sp}" patternUnits="userSpaceOnUse">` +
+      `<rect width="1" height="1" fill="black" opacity="${op}"/></pattern></defs>` +
+      `<rect width="100%" height="100%" fill="url(#scan)"/>`
+    );
+  }
+
+  parts.push("</svg>");
+  return parts.join("\n");
+}
+
+export function exportSVG(grid, theme, fxIntensity = 0.6, filename = "asc-art.svg") {
+  const svg = buildSVG(grid, theme, fxIntensity);
+  const blob = new Blob([svg], { type: "image/svg+xml" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
