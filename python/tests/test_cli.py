@@ -101,3 +101,19 @@ def test_cli_invalid_width_rejected(tmp_path, capsys):
     assert rc != 0
     captured = capsys.readouterr()
     assert "width" in captured.out + captured.err
+
+
+def test_cli_override_palette_uses_other_theme(tmp_path):
+    img_path = tmp_path / "x.png"
+    out_path = tmp_path / "out.png"
+    Image.fromarray(
+        np.full((200, 400, 3), 200, dtype=np.uint8)
+    ).save(img_path, "PNG")
+
+    rc = main([
+        str(img_path), "-o", str(out_path),
+        "--theme", "matrix", "--override-palette", "cyberpunk",
+        "-w", "80",
+    ])
+    assert rc == 0
+    assert out_path.exists()
