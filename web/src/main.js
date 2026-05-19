@@ -164,6 +164,25 @@ function rerender() {
     );
     renderToCanvas(state.lastGrid, state.theme, canvas, state.fxIntensity);
   });
+
+  if (!state.lastSource) {
+    const w = 600, h = 400;
+    const pixels = new Uint8ClampedArray(w * h * 4);
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        const i = (y * w + x) * 4;
+        const dx = x - w * 0.5;
+        const dy = y - h * 0.45;
+        const v = Math.min(255, Math.floor((x + y) / (w + h) * 255 * 1.4));
+        const inCircle = dx * dx + dy * dy < 120 * 120;
+        const vv = inCircle ? Math.min(255, v + 80) : v;
+        pixels[i] = vv; pixels[i+1] = vv; pixels[i+2] = vv; pixels[i+3] = 255;
+      }
+    }
+    state.lastSource = { pixels, w, h };
+    dropzone.hidden = true;
+    rerender();
+  }
 })();
 
 export { state, rerender };
