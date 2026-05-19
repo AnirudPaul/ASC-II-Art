@@ -1,0 +1,24 @@
+{
+  "id": "matrix",
+  "name": "Matrix",
+  "description": "Green-on-black, code-rain glyphs",
+  "charset": {
+    "ramp": " .:ｦｱｲｳﾈﾐ▓█",
+    "edges": { "0": "ー", "45": "／", "90": "｜", "135": "＼" }
+  },
+  "color": {
+    "mode": "monochrome",
+    "background": "#000000",
+    "foreground": "#00ff41",
+    "palette": null
+  },
+  "postfx": {
+    "glow": { "enabled": true, "radius": 4, "intensity": 0.8 },
+    "scanlines": { "enabled": false, "opacity": 0.25, "spacing": 3 },
+    "chromatic_aberration": { "enabled": false, "offset_px": 2 },
+    "vignette": { "enabled": false, "intensity": 0.5 },
+    "grain": { "enabled": false, "intensity": 0.1 }
+  },
+  "frame": { "style": "none" },
+  "background_effect": "code_rain"
+}
