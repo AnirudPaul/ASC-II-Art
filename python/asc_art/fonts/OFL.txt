@@ -1,0 +1,2 @@
+JetBrains Mono is distributed under the SIL Open Font License v1.1.
+See https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt for the full text.
