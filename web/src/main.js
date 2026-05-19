@@ -96,6 +96,84 @@ function rerender() {
     if (!state.lastGrid) return;
     exportSVG(state.lastGrid, state.theme, state.fxIntensity);
   });
+
+  const modeUpload = document.getElementById("mode-upload");
+  const modeCam = document.getElementById("mode-cam");
+  const camVideo = document.getElementById("cam-video");
+  const snapshotBtn = document.getElementById("btn-snapshot");
+  let mode = "upload";
+  let camStream = null;
+  let camRAF = null;
+
+  function setMode(newMode) {
+    mode = newMode;
+    modeUpload.classList.toggle("active", mode === "upload");
+    modeCam.classList.toggle("active", mode === "cam");
+    snapshotBtn.hidden = mode !== "cam";
+
+    if (mode === "upload") {
+      stopCam();
+      dropzone.hidden = !!state.lastSource;
+    } else {
+      dropzone.hidden = true;
+      startCam();
+    }
+  }
+
+  async function startCam() {
+    try {
+      camStream = await navigator.mediaDevices.getUserMedia({ video: true });
+      camVideo.srcObject = camStream;
+      await camVideo.play();
+      loopCam();
+    } catch (e) {
+      dropzone.hidden = false;
+      dropzone.textContent = "Camera denied or unavailable. Upload an image instead.";
+      setMode("upload");
+    }
+  }
+
+  function stopCam() {
+    if (camStream) {
+      camStream.getTracks().forEach((t) => t.stop());
+      camStream = null;
+    }
+    if (camRAF) {
+      cancelAnimationFrame(camRAF);
+      camRAF = null;
+    }
+  }
+
+  function loopCam() {
+    if (!camStream) return;
+    const off = document.createElement("canvas");
+    const liveW = Math.min(state.width, 120);
+    off.width = camVideo.videoWidth || 640;
+    off.height = camVideo.videoHeight || 480;
+    const octx = off.getContext("2d");
+    octx.drawImage(camVideo, 0, 0);
+    const data = octx.getImageData(0, 0, off.width, off.height);
+    state.lastSource = { pixels: data.data, w: off.width, h: off.height };
+
+    state.lastGrid = convert(
+      state.lastSource.pixels, state.lastSource.w, state.lastSource.h,
+      state.theme, liveW, state.edgeSensitivity
+    );
+    renderToCanvas(state.lastGrid, state.theme, canvas, state.fxIntensity);
+    camRAF = requestAnimationFrame(loopCam);
+  }
+
+  modeUpload.addEventListener("click", () => setMode("upload"));
+  modeCam.addEventListener("click", () => setMode("cam"));
+
+  snapshotBtn.addEventListener("click", () => {
+    if (!state.lastSource) return;
+    state.lastGrid = convert(
+      state.lastSource.pixels, state.lastSource.w, state.lastSource.h,
+      state.theme, state.width, state.edgeSensitivity
+    );
+    renderToCanvas(state.lastGrid, state.theme, canvas, state.fxIntensity);
+  });
 })();
 
 export { state, rerender };
