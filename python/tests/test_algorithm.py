@@ -179,3 +179,46 @@ def test_pick_color_palette_picks_white_for_bright_neutral():
     color = pick_color(rgb=(240, 240, 240), mode="palette",
                        foreground="#ffffff", palette=palette)
     assert color == "#ffffff"
+
+
+from asc_art.algorithm import convert
+
+
+def test_convert_returns_grid_of_correct_shape(themes_dir):
+    import json
+    theme = json.loads((themes_dir / "matrix.json").read_text(encoding="utf-8"))
+    img = np.full((400, 800, 3), 128, dtype=np.uint8)
+    grid = convert(img, theme, width=80, edge_sensitivity=0.5)
+    # cell_w = 800/80 = 10, cell_h = 20, H = 400/20 = 20
+    assert len(grid) == 20  # rows
+    assert len(grid[0]) == 80  # cols
+    assert all(isinstance(cell["char"], str) for row in grid for cell in row)
+    assert all(cell["color"].startswith("#") for row in grid for cell in row)
+
+
+def test_convert_solid_white_uses_densest_char(themes_dir):
+    import json
+    theme = json.loads((themes_dir / "matrix.json").read_text(encoding="utf-8"))
+    img = np.full((400, 800, 3), 255, dtype=np.uint8)
+    grid = convert(img, theme, width=80, edge_sensitivity=0.0)
+    # Solid white: no edges, max luminance → densest ramp char
+    expected = theme["charset"]["ramp"][-1]
+    assert grid[10][40]["char"] == expected
+
+
+def test_convert_solid_black_uses_sparsest_char(themes_dir):
+    import json
+    theme = json.loads((themes_dir / "matrix.json").read_text(encoding="utf-8"))
+    img = np.zeros((400, 800, 3), dtype=np.uint8)
+    grid = convert(img, theme, width=80, edge_sensitivity=0.0)
+    expected = theme["charset"]["ramp"][0]
+    assert grid[10][40]["char"] == expected
+
+
+def test_convert_monochrome_theme_all_cells_same_color(themes_dir):
+    import json
+    theme = json.loads((themes_dir / "matrix.json").read_text(encoding="utf-8"))
+    img = np.full((400, 800, 3), 128, dtype=np.uint8)
+    grid = convert(img, theme, width=80, edge_sensitivity=0.0)
+    expected = theme["color"]["foreground"]
+    assert all(cell["color"] == expected for row in grid for cell in row)

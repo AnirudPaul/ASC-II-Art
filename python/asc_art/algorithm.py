@@ -123,3 +123,55 @@ def sobel_per_cell(
     mag = np.take_along_axis(flat, argmax[..., None], axis=2).squeeze(-1)
     angle = np.take_along_axis(flat_angle, argmax[..., None], axis=2).squeeze(-1)
     return mag, angle
+
+
+BASE_EDGE_THRESHOLD = 80.0
+
+
+def convert(
+    img: np.ndarray, theme: dict, width: int = 120, edge_sensitivity: float = 0.5
+) -> list[list[dict]]:
+    """Convert an RGB image array to a 2D grid of {char, color} cells."""
+    if img.ndim != 3 or img.shape[2] != 3:
+        raise ValueError(f"Expected (H, W, 3) RGB array, got shape {img.shape}")
+
+    source_h, source_w = img.shape[:2]
+    cell_w, cell_h, H = compute_cell_dims(source_w, source_h, width)
+    if H == 0:
+        raise ValueError(f"Image too small for width={width}: yields zero rows")
+
+    lum, color = cell_luminance_and_color(img, cell_w, cell_h, width, H)
+    gray = (
+        0.299 * img[..., 0] + 0.587 * img[..., 1] + 0.114 * img[..., 2]
+    ).astype(np.uint8)
+    mag, angle = sobel_per_cell(gray, cell_w, cell_h, width, H)
+
+    edge_threshold = BASE_EDGE_THRESHOLD * (1.0 - edge_sensitivity)
+    is_edge = mag > edge_threshold
+
+    ramp = theme["charset"]["ramp"]
+    edges = theme["charset"]["edges"]
+    color_mode = theme["color"]["mode"]
+    foreground = theme["color"]["foreground"]
+    palette = theme["color"].get("palette")
+
+    grid: list[list[dict]] = []
+    for y in range(H):
+        row: list[dict] = []
+        for x in range(width):
+            ch = pick_char(
+                int(lum[y, x]),
+                bool(is_edge[y, x]),
+                float(angle[y, x]),
+                ramp,
+                edges,
+            )
+            col = pick_color(
+                tuple(int(c) for c in color[y, x]),
+                color_mode,
+                foreground,
+                palette,
+            )
+            row.append({"char": ch, "color": col})
+        grid.append(row)
+    return grid
