@@ -22,6 +22,7 @@ function rerender() {
 }
 
 (async function init() {
+  try {
   const themePicker = document.getElementById("theme-picker");
   state.theme = await buildThemePicker(themePicker, (t) => {
     state.theme = t;
@@ -182,6 +183,11 @@ function rerender() {
     state.lastSource = { pixels, w, h };
     dropzone.hidden = true;
     rerender();
+  }
+  } catch (e) {
+    document.body.innerHTML = `<div style="padding:32px;color:#f55;font-family:monospace">
+      Failed to initialize: ${e.message}
+    </div>`;
   }
 })();
 
