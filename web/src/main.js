@@ -1,6 +1,7 @@
 import { convert } from "./algorithm.js";
 import { renderToCanvas, exportPNG, exportSVG } from "./render.js";
 import { buildThemePicker, bindSlider } from "./ui/controls.js";
+import { openCamera, stopCamera, captureFrame } from "./camera.js";
 
 const state = {
   theme: null,
@@ -122,9 +123,7 @@ function rerender() {
 
   async function startCam() {
     try {
-      camStream = await navigator.mediaDevices.getUserMedia({ video: true });
-      camVideo.srcObject = camStream;
-      await camVideo.play();
+      camStream = await openCamera(camVideo);
       loopCam();
     } catch (e) {
       dropzone.hidden = false;
@@ -134,10 +133,8 @@ function rerender() {
   }
 
   function stopCam() {
-    if (camStream) {
-      camStream.getTracks().forEach((t) => t.stop());
-      camStream = null;
-    }
+    stopCamera(camStream);
+    camStream = null;
     if (camRAF) {
       cancelAnimationFrame(camRAF);
       camRAF = null;
@@ -146,15 +143,8 @@ function rerender() {
 
   function loopCam() {
     if (!camStream) return;
-    const off = document.createElement("canvas");
+    state.lastSource = captureFrame(camVideo);
     const liveW = Math.min(state.width, 120);
-    off.width = camVideo.videoWidth || 640;
-    off.height = camVideo.videoHeight || 480;
-    const octx = off.getContext("2d");
-    octx.drawImage(camVideo, 0, 0);
-    const data = octx.getImageData(0, 0, off.width, off.height);
-    state.lastSource = { pixels: data.data, w: off.width, h: off.height };
-
     state.lastGrid = convert(
       state.lastSource.pixels, state.lastSource.w, state.lastSource.h,
       state.theme, liveW, state.edgeSensitivity
