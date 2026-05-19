@@ -65,3 +65,19 @@ def test_cli_converts_to_svg(tmp_path):
     assert out_path.exists()
     content = out_path.read_text(encoding="utf-8")
     assert "<svg" in content
+
+
+def test_cli_batch_directory(tmp_path):
+    in_dir = tmp_path / "in"
+    out_dir = tmp_path / "out"
+    in_dir.mkdir()
+
+    for i in range(3):
+        Image.fromarray(
+            np.full((200, 400, 3), 50 + i * 60, dtype=np.uint8)
+        ).save(in_dir / f"img{i}.jpg", "JPEG")
+
+    rc = main([str(in_dir), "-o", str(out_dir), "--theme", "matrix", "-w", "80"])
+    assert rc == 0
+    assert out_dir.is_dir()
+    assert len(list(out_dir.glob("*.png"))) == 3
