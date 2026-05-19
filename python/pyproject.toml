@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asc-art"
+version = "1.0.0"
+description = "Themed ASCII art generator — Matrix, Cyberpunk, and more"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+asc-art = "asc_art.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["asc_art*"]
+
+[tool.setuptools.package-data]
+asc_art = ["fonts/*.ttf"]
