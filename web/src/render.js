@@ -108,3 +108,17 @@ function applyPostFX(ctx, canvas, theme, fxIntensity) {
     ctx.putImageData(data, 0, 0);
   }
 }
+
+export function exportPNG(canvas, filename = "asc-art.png") {
+  canvas.toBlob((blob) => {
+    if (!blob) return;
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }, "image/png");
+}
