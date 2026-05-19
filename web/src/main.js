@@ -48,6 +48,46 @@ function rerender() {
     return state.fxIntensity.toFixed(2);
   });
 
+  const dropzone = document.getElementById("dropzone");
+  const fileInput = document.getElementById("file-input");
+
+  async function handleFile(file) {
+    if (!file) return;
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    await new Promise((res, rej) => {
+      img.onload = res;
+      img.onerror = rej;
+      img.src = url;
+    });
+    const off = document.createElement("canvas");
+    off.width = img.naturalWidth;
+    off.height = img.naturalHeight;
+    const octx = off.getContext("2d");
+    octx.drawImage(img, 0, 0);
+    const data = octx.getImageData(0, 0, off.width, off.height);
+    state.lastSource = { pixels: data.data, w: off.width, h: off.height };
+    URL.revokeObjectURL(url);
+    dropzone.hidden = true;
+    rerender();
+  }
+
+  fileInput.addEventListener("change", (e) => {
+    handleFile(e.target.files?.[0]);
+  });
+  dropzone.addEventListener("dragover", (e) => {
+    e.preventDefault();
+    dropzone.style.borderColor = "#00ff41";
+  });
+  dropzone.addEventListener("dragleave", () => {
+    dropzone.style.borderColor = "";
+  });
+  dropzone.addEventListener("drop", (e) => {
+    e.preventDefault();
+    dropzone.style.borderColor = "";
+    handleFile(e.dataTransfer.files?.[0]);
+  });
+
   document.getElementById("btn-save-png").addEventListener("click", () => {
     if (!state.lastGrid) return;
     exportPNG(canvas);
