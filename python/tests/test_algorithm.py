@@ -148,3 +148,34 @@ def test_pick_char_edge_wraps_above_157_5():
     edges = {"0": "-", "45": "/", "90": "|", "135": "\\"}
     char = pick_char(luminance=200, is_edge=True, angle=170, ramp="abc", edges=edges)
     assert char == "-"
+
+
+from asc_art.algorithm import pick_color
+
+
+def test_pick_color_monochrome_returns_foreground():
+    color = pick_color(rgb=(50, 50, 50), mode="monochrome",
+                       foreground="#00ff41", palette=None)
+    assert color == "#00ff41"
+
+
+def test_pick_color_palette_snaps_to_nearest():
+    palette = ["#ff0000", "#00ff00", "#0000ff"]
+    # Cell color is dark red-ish → nearest palette entry is red
+    color = pick_color(rgb=(200, 30, 30), mode="palette",
+                       foreground="#ffffff", palette=palette)
+    assert color == "#ff0000"
+
+
+def test_pick_color_palette_exact_match():
+    palette = ["#ff00ff", "#00ffff", "#fcee0a"]
+    color = pick_color(rgb=(252, 238, 10), mode="palette",
+                       foreground="#fcee0a", palette=palette)
+    assert color == "#fcee0a"
+
+
+def test_pick_color_palette_picks_white_for_bright_neutral():
+    palette = ["#000000", "#ffffff", "#fcee0a"]
+    color = pick_color(rgb=(240, 240, 240), mode="palette",
+                       foreground="#ffffff", palette=palette)
+    assert color == "#ffffff"

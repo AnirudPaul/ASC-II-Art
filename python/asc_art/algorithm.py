@@ -68,6 +68,35 @@ def pick_char(
     return ramp[idx]
 
 
+def _hex_to_rgb(hex_color: str) -> tuple[int, int, int]:
+    h = hex_color.lstrip("#")
+    return int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
+
+
+def pick_color(
+    rgb: tuple[int, int, int],
+    mode: str,
+    foreground: str,
+    palette: list[str] | None,
+) -> str:
+    """Pick a hex color for a cell."""
+    if mode == "monochrome":
+        return foreground
+    if mode == "palette":
+        if not palette:
+            raise ValueError("palette mode requires a non-empty palette")
+        target = np.array(rgb, dtype=np.float32)
+        best, best_dist = palette[0], float("inf")
+        for entry in palette:
+            er, eg, eb = _hex_to_rgb(entry)
+            diff = target - np.array([er, eg, eb], dtype=np.float32)
+            d = float(np.dot(diff, diff))
+            if d < best_dist:
+                best, best_dist = entry, d
+        return best
+    raise ValueError(f"Unknown color mode: {mode}")
+
+
 def sobel_per_cell(
     gray: np.ndarray, cell_w: int, cell_h: int, W: int, H: int
 ) -> tuple[np.ndarray, np.ndarray]:
