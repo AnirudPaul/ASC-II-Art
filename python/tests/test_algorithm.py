@@ -95,3 +95,56 @@ def test_sobel_horizontal_edge_detects_vertical_gradient():
     img[5:, :] = 255
     mag, angle = sobel_per_cell(img, cell_w=5, cell_h=5, W=2, H=2)
     assert mag.max() > 100
+
+
+from asc_art.algorithm import pick_char
+
+
+def test_pick_char_non_edge_dark_to_sparse():
+    ramp = " .:#@"  # 5 chars
+    char = pick_char(luminance=0, is_edge=False, angle=0, ramp=ramp, edges={})
+    assert char == " "
+
+
+def test_pick_char_non_edge_bright_to_dense():
+    ramp = " .:#@"
+    char = pick_char(luminance=255, is_edge=False, angle=0, ramp=ramp, edges={})
+    assert char == "@"
+
+
+def test_pick_char_non_edge_mid_to_middle():
+    ramp = " .:#@"
+    # L=128 → 128/256 * 5 = 2.5 → floor = 2 → ":"
+    char = pick_char(luminance=128, is_edge=False, angle=0, ramp=ramp, edges={})
+    assert char == ":"
+
+
+def test_pick_char_edge_zero_bucket():
+    edges = {"0": "-", "45": "/", "90": "|", "135": "\\"}
+    char = pick_char(luminance=200, is_edge=True, angle=10, ramp="abc", edges=edges)
+    assert char == "-"
+
+
+def test_pick_char_edge_45_bucket():
+    edges = {"0": "-", "45": "/", "90": "|", "135": "\\"}
+    char = pick_char(luminance=200, is_edge=True, angle=50, ramp="abc", edges=edges)
+    assert char == "/"
+
+
+def test_pick_char_edge_90_bucket():
+    edges = {"0": "-", "45": "/", "90": "|", "135": "\\"}
+    char = pick_char(luminance=200, is_edge=True, angle=85, ramp="abc", edges=edges)
+    assert char == "|"
+
+
+def test_pick_char_edge_135_bucket():
+    edges = {"0": "-", "45": "/", "90": "|", "135": "\\"}
+    char = pick_char(luminance=200, is_edge=True, angle=120, ramp="abc", edges=edges)
+    assert char == "\\"
+
+
+def test_pick_char_edge_wraps_above_157_5():
+    # Angles in [157.5, 180) belong to "0" bucket
+    edges = {"0": "-", "45": "/", "90": "|", "135": "\\"}
+    char = pick_char(luminance=200, is_edge=True, angle=170, ramp="abc", edges=edges)
+    assert char == "-"

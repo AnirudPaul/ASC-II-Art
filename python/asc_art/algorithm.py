@@ -49,6 +49,25 @@ def _convolve2d_same(arr: np.ndarray, kernel: np.ndarray) -> np.ndarray:
     return out
 
 
+def pick_char(
+    luminance: int, is_edge: bool, angle: float, ramp: str, edges: dict[str, str]
+) -> str:
+    """Pick a single character for a cell."""
+    if is_edge:
+        a = angle % 180.0
+        if a < 22.5 or a >= 157.5:
+            return edges["0"]
+        if a < 67.5:
+            return edges["45"]
+        if a < 112.5:
+            return edges["90"]
+        return edges["135"]
+    n = len(ramp)
+    idx = int(luminance / 256.0 * n)
+    idx = max(0, min(n - 1, idx))
+    return ramp[idx]
+
+
 def sobel_per_cell(
     gray: np.ndarray, cell_w: int, cell_h: int, W: int, H: int
 ) -> tuple[np.ndarray, np.ndarray]:
