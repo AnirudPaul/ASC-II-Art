@@ -93,24 +93,73 @@ def _hex_to_rgb(hex_color: str) -> tuple[int, int, int]:
     return int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
 
 
+def _srgb_to_linear(c: float) -> float:
+    # c in [0, 1]
+    if c <= 0.04045:
+        return c / 12.92
+    return ((c + 0.055) / 1.055) ** 2.4
+
+
+# D65 reference white (CIE 1931)
+_XN = 0.95047
+_YN = 1.00000
+_ZN = 1.08883
+
+
+def _f_lab(t: float) -> float:
+    # CIE LAB nonlinearity
+    delta = 6.0 / 29.0
+    if t > delta ** 3:
+        return t ** (1.0 / 3.0)
+    return t / (3.0 * delta * delta) + 4.0 / 29.0
+
+
+def rgb_to_lab(r: int, g: int, b: int) -> tuple[float, float, float]:
+    """Convert 8-bit sRGB to CIE L*a*b* (D65 whitepoint).
+
+    Used for perceptual palette quantization. Matches the JS port bit-for-bit
+    for any given integer RGB triple (both sides use IEEE 754 doubles and the
+    same formulas)."""
+    rl = _srgb_to_linear(r / 255.0)
+    gl = _srgb_to_linear(g / 255.0)
+    bl = _srgb_to_linear(b / 255.0)
+    # sRGB D65 → XYZ
+    x = rl * 0.4124564 + gl * 0.3575761 + bl * 0.1804375
+    y = rl * 0.2126729 + gl * 0.7151522 + bl * 0.0721750
+    z = rl * 0.0193339 + gl * 0.1191920 + bl * 0.9503041
+    fx = _f_lab(x / _XN)
+    fy = _f_lab(y / _YN)
+    fz = _f_lab(z / _ZN)
+    L = 116.0 * fy - 16.0
+    a = 500.0 * (fx - fy)
+    bb = 200.0 * (fy - fz)
+    return L, a, bb
+
+
 def pick_color(
     rgb: tuple[int, int, int],
     mode: str,
     foreground: str,
     palette: list[str] | None,
 ) -> str:
-    """Pick a hex color for a cell."""
+    """Pick a hex color for a cell.
+
+    Palette mode uses perceptual CIE76 ΔE distance in LAB space.
+    """
     if mode == "monochrome":
         return foreground
     if mode == "palette":
         if not palette:
             raise ValueError("palette mode requires a non-empty palette")
-        target = np.array(rgb, dtype=np.float32)
+        target_lab = rgb_to_lab(rgb[0], rgb[1], rgb[2])
         best, best_dist = palette[0], float("inf")
         for entry in palette:
             er, eg, eb = _hex_to_rgb(entry)
-            diff = target - np.array([er, eg, eb], dtype=np.float32)
-            d = float(np.dot(diff, diff))
+            el, ea, ebb = rgb_to_lab(er, eg, eb)
+            dl = target_lab[0] - el
+            da = target_lab[1] - ea
+            db = target_lab[2] - ebb
+            d = dl * dl + da * da + db * db
             if d < best_dist:
                 best, best_dist = entry, d
         return best

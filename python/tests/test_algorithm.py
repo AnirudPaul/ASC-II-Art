@@ -270,3 +270,38 @@ def test_sobel_angle_circular_mean_weighted():
     result = circular_mean_angle_deg(angles_rad, mags)
     # Strongly weighted toward 0°
     assert result < 15.0 or result > 165.0
+
+
+def test_rgb_to_lab_known_values():
+    """sRGB(255,0,0) → LAB approx (53.24, 80.09, 67.20). Use loose tolerance."""
+    from asc_art.algorithm import rgb_to_lab
+    L, a, b = rgb_to_lab(255, 0, 0)
+    assert abs(L - 53.24) < 1.0
+    assert abs(a - 80.09) < 1.0
+    assert abs(b - 67.20) < 1.0
+
+
+def test_rgb_to_lab_white():
+    from asc_art.algorithm import rgb_to_lab
+    L, a, b = rgb_to_lab(255, 255, 255)
+    assert abs(L - 100.0) < 0.5
+    assert abs(a) < 0.5
+    assert abs(b) < 0.5
+
+
+def test_pick_color_palette_perceptual_neighbor():
+    """A muted yellow-green should pick the muted palette entry, not pure neon yellow.
+    In RGB euclidean this might tie or pick wrong; in LAB the muted entry is closer.
+    """
+    palette = ["#fcee0a", "#9a9a3a"]  # neon yellow, muted olive
+    # RGB (140, 140, 60): a desaturated olive-ish color
+    color = pick_color(rgb=(140, 140, 60), mode="palette",
+                       foreground="#ffffff", palette=palette)
+    assert color == "#9a9a3a"
+
+
+def test_pick_color_palette_exact_match_still_works():
+    palette = ["#ff00ff", "#00ffff", "#fcee0a"]
+    color = pick_color(rgb=(252, 238, 10), mode="palette",
+                       foreground="#fcee0a", palette=palette)
+    assert color == "#fcee0a"
