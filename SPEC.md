@@ -25,11 +25,22 @@ Also retain the average RGB for step 5.
 
 ### 3. Sobel edge detection
 
-Run a 3×3 Sobel on the grayscale source (before cell aggregation) to get `Gx`, `Gy` per pixel. Per cell, find the pixel with the strongest gradient magnitude `G = √(Gx² + Gy²)` and record its angle `θ = atan2(Gy, Gx)`.
+Run a 3×3 Sobel on the grayscale source (before cell aggregation) to get `Gx`, `Gy` per pixel. Per cell:
+
+- **Magnitude** `G_cell = max over pixels p in cell of √(Gx_p² + Gy_p²)`. Used for the threshold check.
+- **Angle** `θ_cell` = magnitude-weighted circular mean of pixel angles across the cell:
+
+  ```
+  sum_sin = Σ_p  G_p · sin(2·atan2(Gy_p, Gx_p))
+  sum_cos = Σ_p  G_p · cos(2·atan2(Gy_p, Gx_p))
+  θ_cell  = (½ · atan2(sum_sin, sum_cos))  mod 180°
+  ```
+
+  Working in *doubled-angle* space handles the [0°, 180°) wraparound — a line at 1° and a line at 179° both describe a near-horizontal axis, and doubling makes their vector sum point the right way. If both sums are zero (uniform cell), `θ_cell = 0` (won't matter — the threshold check will reject the cell).
 
 - `base_threshold = 80`
 - `edge_threshold = base_threshold × (1 − slider_value)` where `slider_value ∈ [0, 1]`
-- Cell is "edge cell" iff `G > edge_threshold`.
+- Cell is "edge cell" iff `G_cell > edge_threshold`.
 
 ### 4. Pick a character
 
@@ -44,7 +55,9 @@ Otherwise: `index = clamp(floor(L / 256 × len(ramp)), 0, len(ramp) − 1)`; `ch
 ### 5. Pick a color
 
 - `color.mode == "monochrome"`: `color = theme.color.foreground`.
-- `color.mode == "palette"`: snap the cell's average RGB to nearest entry in `theme.color.palette` (Euclidean distance in RGB).
+- `color.mode == "palette"`: convert the cell's average RGB to CIE L\*a\*b\* (sRGB D65, standard CIE 1931 transform). Pick the palette entry minimizing CIE76 ΔE — Euclidean distance in LAB space. Palette entries can be pre-converted to LAB at theme load (one-time cost).
+
+LAB conversion: sRGB → linear RGB (gamma piecewise: `c/12.92` if `c ≤ 0.04045`, else `((c+0.055)/1.055)^2.4`) → XYZ (D65 matrix) → LAB with whitepoint `Xn=0.95047, Yn=1.00000, Zn=1.08883`. Both Python and JS implementations use bit-identical formulas and IEEE 754 doubles — outputs match exactly for any 8-bit RGB input.
 
 ### 6. Output
 
