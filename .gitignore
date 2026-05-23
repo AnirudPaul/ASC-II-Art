@@ -1,6 +1,9 @@
 # Superpowers brainstorming workspace
 .superpowers/
 
+# AI-assisted design docs / plans (kept local, not tracked)
+docs/superpowers/
+
 # Python
 __pycache__/
 *.py[cod]
