@@ -60,6 +60,22 @@ function sampleGray(gray, sourceW, sourceH, x, y) {
   return gray[yi * sourceW + xi];
 }
 
+export function circularMeanAngleDeg(anglesRad, magnitudes) {
+  let sumSin = 0;
+  let sumCos = 0;
+  for (let i = 0; i < anglesRad.length; i++) {
+    const t = anglesRad[i];
+    const m = magnitudes[i];
+    sumSin += m * Math.sin(2 * t);
+    sumCos += m * Math.cos(2 * t);
+  }
+  if (sumSin === 0 && sumCos === 0) return 0;
+  const meanRad = Math.atan2(sumSin, sumCos) / 2;
+  let deg = (meanRad * 180) / Math.PI;
+  deg = ((deg % 180) + 180) % 180;
+  return deg;
+}
+
 // Per-cell max gradient magnitude and its angle (in [0, 180) degrees).
 // Edge-padded so uniform regions yield zero gradient (matches Python).
 export function sobelPerCell(pixels, sourceW, sourceH, cellW, cellH, W, H) {
@@ -91,24 +107,33 @@ export function sobelPerCell(pixels, sourceW, sourceH, cellW, cellH, W, H) {
   const angle = new Float32Array(H * W);
   for (let cy = 0; cy < H; cy++) {
     for (let cx = 0; cx < W; cx++) {
-      let maxMag = 0, maxAng = 0;
+      let maxMag = 0;
+      let sumSin = 0;
+      let sumCos = 0;
       for (let py = 0; py < cellH; py++) {
         const srcY = cy * cellH + py;
         for (let px = 0; px < cellW; px++) {
           const srcX = cx * cellW + px;
           const i = srcY * sourceW + srcX;
-          const m = Math.sqrt(gx[i] * gx[i] + gy[i] * gy[i]);
-          if (m > maxMag) {
-            maxMag = m;
-            let a = (Math.atan2(gy[i], gx[i]) * 180) / Math.PI;
-            a = ((a % 180) + 180) % 180;
-            maxAng = a;
-          }
+          const sx = gx[i];
+          const sy = gy[i];
+          const m = Math.sqrt(sx * sx + sy * sy);
+          if (m > maxMag) maxMag = m;
+          const t = Math.atan2(sy, sx);
+          sumSin += m * Math.sin(2 * t);
+          sumCos += m * Math.cos(2 * t);
         }
       }
       const ci = cy * W + cx;
       mag[ci] = maxMag;
-      angle[ci] = maxAng;
+      if (sumSin === 0 && sumCos === 0) {
+        angle[ci] = 0;
+      } else {
+        const meanRad = Math.atan2(sumSin, sumCos) / 2;
+        let deg = (meanRad * 180) / Math.PI;
+        deg = ((deg % 180) + 180) % 180;
+        angle[ci] = deg;
+      }
     }
   }
   return { mag, angle };

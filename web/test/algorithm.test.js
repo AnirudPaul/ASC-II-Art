@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { computeCellDims, cellLuminanceAndColor, sobelPerCell, pickChar, pickColor, convert } from "../src/algorithm.js";
+import { computeCellDims, cellLuminanceAndColor, sobelPerCell, pickChar, pickColor, convert, circularMeanAngleDeg } from "../src/algorithm.js";
 
 describe("computeCellDims", () => {
   it("computes cell dims for square image at W=100", () => {
@@ -120,5 +120,59 @@ describe("convert", () => {
     expect(grid.length).toBe(2);
     expect(grid[0].length).toBe(4);
     expect(grid[0][0].char).toBe("@");
+  });
+});
+
+describe("circularMeanAngleDeg", () => {
+  it("uniform direction: two votes at 0° → 0°", () => {
+    const result = circularMeanAngleDeg([0, 0], [1, 1]);
+    expect(result).toBeLessThan(5);
+  });
+
+  it("wraparound: 179° and 1° average to ~0°, not ~90°", () => {
+    const result = circularMeanAngleDeg(
+      [(179 * Math.PI) / 180, (1 * Math.PI) / 180], [1, 1]
+    );
+    expect(result < 5 || result > 175).toBe(true);
+  });
+
+  it("magnitude weighting: strong 0° outweighs weak 90°", () => {
+    const result = circularMeanAngleDeg(
+      [0, Math.PI / 2], [10, 1]
+    );
+    expect(result < 15 || result > 165).toBe(true);
+  });
+
+  it("all-zero magnitudes → 0", () => {
+    expect(circularMeanAngleDeg([0, Math.PI / 2], [0, 0])).toBe(0);
+  });
+});
+
+describe("sobelPerCell angle (circular mean)", () => {
+  it("vertical edge → angle ~0°", () => {
+    const buf = new Uint8ClampedArray(10 * 10 * 4);
+    for (let y = 0; y < 10; y++) {
+      for (let x = 0; x < 10; x++) {
+        const v = x >= 5 ? 255 : 0;
+        const idx = (y * 10 + x) * 4;
+        buf[idx] = v; buf[idx+1] = v; buf[idx+2] = v; buf[idx+3] = 255;
+      }
+    }
+    const { angle } = sobelPerCell(buf, 10, 10, 5, 5, 2, 2);
+    expect(angle[0] < 5 || angle[0] > 175).toBe(true);
+  });
+
+  it("horizontal edge → angle ~90°", () => {
+    const buf = new Uint8ClampedArray(10 * 10 * 4);
+    for (let y = 0; y < 10; y++) {
+      for (let x = 0; x < 10; x++) {
+        const v = y >= 5 ? 255 : 0;
+        const idx = (y * 10 + x) * 4;
+        buf[idx] = v; buf[idx+1] = v; buf[idx+2] = v; buf[idx+3] = 255;
+      }
+    }
+    const { angle } = sobelPerCell(buf, 10, 10, 5, 5, 2, 2);
+    expect(angle[0]).toBeGreaterThan(85);
+    expect(angle[0]).toBeLessThan(95);
   });
 });
