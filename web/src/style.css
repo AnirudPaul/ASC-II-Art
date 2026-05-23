@@ -64,3 +64,8 @@ canvas { max-width: 100%; height: auto; }
   font-family: inherit; cursor: pointer; font-weight: bold;
 }
 .actions button:hover { background: #33ff66; }
+.actions .btn-secondary {
+  background: transparent; color: #00ff41; border: 1px solid #00ff41;
+}
+.actions .btn-secondary:hover { background: rgba(0, 255, 65, 0.12); color: #00ff41; }
+#stage.drag-over { outline: 2px dashed #00ff41; outline-offset: -8px; }

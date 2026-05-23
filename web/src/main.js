@@ -52,6 +52,8 @@ function rerender() {
 
   const dropzone = document.getElementById("dropzone");
   const fileInput = document.getElementById("file-input");
+  const stage = document.getElementById("stage");
+  const btnUpload = document.getElementById("btn-upload");
 
   async function handleFile(file) {
     if (!file) return;
@@ -76,17 +78,24 @@ function rerender() {
 
   fileInput.addEventListener("change", (e) => {
     handleFile(e.target.files?.[0]);
+    e.target.value = "";
   });
-  dropzone.addEventListener("dragover", (e) => {
+  btnUpload.addEventListener("click", () => {
+    if (mode !== "upload") setMode("upload");
+    fileInput.click();
+  });
+  stage.addEventListener("dragover", (e) => {
+    if (mode !== "upload") return;
     e.preventDefault();
-    dropzone.style.borderColor = "#00ff41";
+    stage.classList.add("drag-over");
   });
-  dropzone.addEventListener("dragleave", () => {
-    dropzone.style.borderColor = "";
+  stage.addEventListener("dragleave", (e) => {
+    if (e.target === stage) stage.classList.remove("drag-over");
   });
-  dropzone.addEventListener("drop", (e) => {
+  stage.addEventListener("drop", (e) => {
+    if (mode !== "upload") return;
     e.preventDefault();
-    dropzone.style.borderColor = "";
+    stage.classList.remove("drag-over");
     handleFile(e.dataTransfer.files?.[0]);
   });
 
