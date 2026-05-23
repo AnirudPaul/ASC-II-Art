@@ -10,13 +10,13 @@
     "mode": "palette",
     "background": "#0a0a1a",
     "foreground": "#fcee0a",
-    "palette": ["#fcee0a", "#ff00ff", "#00ffff", "#ffffff", "#0a0a1a"]
+    "palette": ["#fcee0a", "#b8a800", "#ff00ff", "#a01680", "#00ffff", "#1a8a96", "#ffffff", "#7a7a8a", "#2a1a3a"]
   },
   "postfx": {
     "glow": { "enabled": true, "radius": 3, "intensity": 0.7 },
     "scanlines": { "enabled": true, "opacity": 0.18, "spacing": 3 },
     "chromatic_aberration": { "enabled": true, "offset_px": 2 },
-    "vignette": { "enabled": true, "intensity": 0.45 },
+    "vignette": { "enabled": true, "intensity": 0.22 },
     "grain": { "enabled": true, "intensity": 0.06 }
   },
   "frame": { "style": "none" },

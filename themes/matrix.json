@@ -16,7 +16,7 @@
     "glow": { "enabled": true, "radius": 4, "intensity": 0.8 },
     "scanlines": { "enabled": true, "opacity": 0.15, "spacing": 3 },
     "chromatic_aberration": { "enabled": false, "offset_px": 2 },
-    "vignette": { "enabled": true, "intensity": 0.35 },
+    "vignette": { "enabled": true, "intensity": 0.18 },
     "grain": { "enabled": true, "intensity": 0.05 }
   },
   "frame": { "style": "none" },
