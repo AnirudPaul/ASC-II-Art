@@ -222,3 +222,51 @@ def test_convert_monochrome_theme_all_cells_same_color(themes_dir):
     grid = convert(img, theme, width=80, edge_sensitivity=0.0)
     expected = theme["color"]["foreground"]
     assert all(cell["color"] == expected for row in grid for cell in row)
+
+
+def test_sobel_angle_uniform_vertical_edge():
+    """A clean vertical edge: gradient is horizontal (angle ~0° in [0,180))."""
+    img = np.zeros((10, 10), dtype=np.uint8)
+    img[:, 5:] = 255
+    _, angle = sobel_per_cell(img, cell_w=5, cell_h=5, W=2, H=2)
+    # Strongest cells straddle x=5; angle should be near 0 (or near 180, but mod 180 → 0)
+    # Find the cell with max mag
+    mag, ang = sobel_per_cell(img, cell_w=5, cell_h=5, W=2, H=2)
+    # Both cells contain the edge; their reported angle should be ~0° (horizontal gradient)
+    assert ang[0, 0] < 5.0 or ang[0, 0] > 175.0
+
+
+def test_sobel_angle_uniform_horizontal_edge():
+    """A clean horizontal edge: gradient is vertical (angle ~90°)."""
+    img = np.zeros((10, 10), dtype=np.uint8)
+    img[5:, :] = 255
+    _, ang = sobel_per_cell(img, cell_w=5, cell_h=5, W=2, H=2)
+    assert 85.0 < ang[0, 0] < 95.0
+
+
+def test_sobel_angle_circular_mean_handles_wraparound():
+    """Two pixels with opposite signs of gradient direction (both nearly horizontal,
+    one at angle 1°, one at 179°) average to ~0°, not ~90°."""
+    # Construct a 4x4 grayscale region where two strong gradient pixels lie
+    # at nearly-opposite raw angles but represent the same axial direction.
+    # Use a vertical edge (yields angle 0° on left pixel and angle 0° on right,
+    # but with slight noise we can verify wraparound). For deterministic test,
+    # use the circular-mean helper directly.
+    from asc_art.algorithm import circular_mean_angle_deg
+    import math
+    # Two equal-magnitude samples: one at 179°, one at 1°. Circular mean → 0° (mod 180).
+    angles_rad = [math.radians(179), math.radians(1)]
+    mags = [1.0, 1.0]
+    result = circular_mean_angle_deg(angles_rad, mags)
+    assert result < 5.0 or result > 175.0
+
+
+def test_sobel_angle_circular_mean_weighted():
+    """Magnitude weighting: a strong 0° vote outweighs a weak 90° vote."""
+    from asc_art.algorithm import circular_mean_angle_deg
+    import math
+    angles_rad = [math.radians(0), math.radians(90)]
+    mags = [10.0, 1.0]
+    result = circular_mean_angle_deg(angles_rad, mags)
+    # Strongly weighted toward 0°
+    assert result < 15.0 or result > 165.0

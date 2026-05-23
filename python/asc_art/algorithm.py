@@ -33,6 +33,26 @@ SOBEL_X = np.array([[-1, 0, 1], [-2, 0, 2], [-1, 0, 1]], dtype=np.float32)
 SOBEL_Y = np.array([[-1, -2, -1], [0, 0, 0], [1, 2, 1]], dtype=np.float32)
 
 
+def circular_mean_angle_deg(angles_rad, magnitudes) -> float:
+    """Magnitude-weighted circular mean of axial angles, returned in degrees [0, 180).
+
+    Uses doubled-angle space: a line at 179° and a line at 1° both describe
+    a nearly-horizontal axis. Doubling brings them close (358° ≈ 2°), so the
+    weighted vector sum averages correctly; halving the result recovers the axis.
+    """
+    import math
+    sum_sin = 0.0
+    sum_cos = 0.0
+    for theta, m in zip(angles_rad, magnitudes):
+        sum_sin += m * math.sin(2.0 * theta)
+        sum_cos += m * math.cos(2.0 * theta)
+    if sum_sin == 0.0 and sum_cos == 0.0:
+        return 0.0
+    mean_rad = math.atan2(sum_sin, sum_cos) / 2.0
+    deg = math.degrees(mean_rad) % 180.0
+    return deg
+
+
 def _convolve2d_same(arr: np.ndarray, kernel: np.ndarray) -> np.ndarray:
     """Plain 2D convolution with edge-padded borders. Pure numpy, no scipy.
 
@@ -103,26 +123,34 @@ def sobel_per_cell(
     """Run Sobel on the source grayscale image, aggregate per cell.
 
     Returns (magnitude, angle_degrees) each shape (H, W).
-    For each cell, returns the gradient at the pixel with max magnitude inside it.
-    angle is in degrees in [0, 180).
+    - magnitude: gradient magnitude at the pixel with max magnitude inside the cell
+      (used for the edge threshold check).
+    - angle: magnitude-weighted circular mean of pixel angles across the cell,
+      in degrees in [0, 180). Smoother than the single-pixel angle — reduces
+      flicker in live-camera mode and noise-sensitivity in still images.
     """
     gx = _convolve2d_same(gray.astype(np.float32), SOBEL_X)
     gy = _convolve2d_same(gray.astype(np.float32), SOBEL_Y)
     mag_full = np.sqrt(gx * gx + gy * gy)
-    angle_full = np.degrees(np.arctan2(gy, gx))
-    angle_full = np.mod(angle_full, 180.0)
+    # Raw angle in radians, in [-π, π]
+    angle_rad_full = np.arctan2(gy, gx)
 
     cropped_mag = mag_full[: H * cell_h, : W * cell_w]
-    cropped_angle = angle_full[: H * cell_h, : W * cell_w]
-    mag_blocks = cropped_mag.reshape(H, cell_h, W, cell_w)
-    angle_blocks = cropped_angle.reshape(H, cell_h, W, cell_w)
+    cropped_ang = angle_rad_full[: H * cell_h, : W * cell_w]
+    mag_blocks = cropped_mag.reshape(H, cell_h, W, cell_w).transpose(0, 2, 1, 3).reshape(H, W, cell_h * cell_w)
+    ang_blocks = cropped_ang.reshape(H, cell_h, W, cell_w).transpose(0, 2, 1, 3).reshape(H, W, cell_h * cell_w)
 
-    flat = mag_blocks.transpose(0, 2, 1, 3).reshape(H, W, cell_h * cell_w)
-    flat_angle = angle_blocks.transpose(0, 2, 1, 3).reshape(H, W, cell_h * cell_w)
-    argmax = flat.argmax(axis=2)
-    mag = np.take_along_axis(flat, argmax[..., None], axis=2).squeeze(-1)
-    angle = np.take_along_axis(flat_angle, argmax[..., None], axis=2).squeeze(-1)
-    return mag, angle
+    # max magnitude per cell (for threshold check)
+    mag = mag_blocks.max(axis=2)
+
+    # Magnitude-weighted circular mean of doubled angles, vectorized
+    doubled = 2.0 * ang_blocks
+    sin_sum = (mag_blocks * np.sin(doubled)).sum(axis=2)
+    cos_sum = (mag_blocks * np.cos(doubled)).sum(axis=2)
+    mean_rad = np.arctan2(sin_sum, cos_sum) / 2.0
+    angle = np.mod(np.degrees(mean_rad), 180.0).astype(np.float32)
+    # Cells with zero total magnitude: arctan2(0,0)=0 → angle=0, fine (will fail threshold).
+    return mag.astype(np.float32), angle
 
 
 BASE_EDGE_THRESHOLD = 80.0
