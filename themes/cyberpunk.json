@@ -3,7 +3,7 @@
   "name": "Cyberpunk 2077",
   "description": "Neon yellow with magenta/cyan chromatic aberration",
   "charset": {
-    "ramp": " .·:ŦÐ¢§¥▓█",
+    "ramp": " .·:ŦÐ¢§ÆØ",
     "edges": { "0": "═", "45": "╱", "90": "║", "135": "╲" }
   },
   "color": {
@@ -13,11 +13,11 @@
     "palette": ["#fcee0a", "#ff00ff", "#00ffff", "#ffffff", "#0a0a1a"]
   },
   "postfx": {
-    "glow": { "enabled": true, "radius": 3, "intensity": 0.6 },
-    "scanlines": { "enabled": false, "opacity": 0.2, "spacing": 3 },
+    "glow": { "enabled": true, "radius": 3, "intensity": 0.7 },
+    "scanlines": { "enabled": true, "opacity": 0.18, "spacing": 3 },
     "chromatic_aberration": { "enabled": true, "offset_px": 2 },
-    "vignette": { "enabled": false, "intensity": 0.4 },
-    "grain": { "enabled": false, "intensity": 0.1 }
+    "vignette": { "enabled": true, "intensity": 0.45 },
+    "grain": { "enabled": true, "intensity": 0.06 }
   },
   "frame": { "style": "none" },
   "background_effect": "none"
