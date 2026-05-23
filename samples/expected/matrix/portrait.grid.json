@@ -7452,42 +7452,6 @@
         "color": "#00ff41"
       },
       {
-        "char": "｜",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "｜",
-        "color": "#00ff41"
-      },
-      {
         "char": "／",
         "color": "#00ff41"
       },
@@ -7516,39 +7480,75 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
         "color": "#00ff41"
       },
       {
@@ -7934,7 +7934,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
@@ -8030,834 +8030,834 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
         "char": "｜",
         "color": "#00ff41"
       },
       {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
         "char": "／",
         "color": "#00ff41"
       },
@@ -9340,7 +9340,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "｜",
+        "char": "／",
         "color": "#00ff41"
       },
       {
@@ -10273,6 +10273,2400 @@
       },
       {
         "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ".",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": "＼",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": "／",
         "color": "#00ff41"
       },
       {
@@ -10280,616 +12674,6 @@
         "color": "#00ff41"
       },
       {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ー",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
         "char": "ﾐ",
         "color": "#00ff41"
       },
@@ -10915,328 +12699,6 @@
       },
       {
         "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ー",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
         "color": "#00ff41"
       },
       {
@@ -11484,573 +12946,75 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       },
       {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
-        "color": "#00ff41"
-      },
-      {
-        "char": ".",
+        "char": ":",
         "color": "#00ff41"
       }
     ],
@@ -12180,19 +13144,19 @@
         "color": "#00ff41"
       },
       {
-        "char": ".",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
-        "char": ":",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": "ﾐ",
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": "ﾐ",
         "color": "#00ff41"
       },
       {
@@ -12452,15 +13416,15 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ﾐ",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ﾐ",
         "color": "#00ff41"
       },
       {
-        "char": ":",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -12662,493 +13626,11 @@
         "color": "#00ff41"
       },
       {
-        "char": ":",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
         "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
         "color": "#00ff41"
       },
       {
@@ -13424,11 +13906,11 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
-        "char": ":",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -13622,11 +14104,11 @@
         "color": "#00ff41"
       },
       {
-        "char": ":",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -13906,493 +14388,11 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
         "char": "ﾐ",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -14586,7 +14586,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -14874,493 +14874,11 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -16996,7 +16514,11 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
         "color": "#00ff41"
       },
       {
@@ -17288,7 +16810,485 @@
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -17478,7 +17478,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -17495,6 +17495,1444 @@
       },
       {
         "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ﾐ",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      }
+    ],
+    [
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": ":",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
+        "color": "#00ff41"
+      },
+      {
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -17836,1444 +19274,6 @@
       {
         "char": ":",
         "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      }
-    ],
-    [
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "ﾐ",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
-      },
-      {
-        "char": ":",
-        "color": "#00ff41"
       },
       {
         "char": ":",
@@ -19414,7 +19414,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -19686,7 +19686,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": "ー",
         "color": "#00ff41"
       },
       {
@@ -24322,15 +24322,15 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
@@ -24414,7 +24414,11 @@
         "color": "#00ff41"
       },
       {
-        "char": "／",
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
         "color": "#00ff41"
       },
       {
@@ -24426,11 +24430,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
@@ -24812,27 +24812,7 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
-        "color": "#00ff41"
-      },
-      {
-        "char": "＼",
+        "char": "｜",
         "color": "#00ff41"
       },
       {
@@ -24840,7 +24820,55 @@
         "color": "#00ff41"
       },
       {
-        "char": "＼",
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
+        "color": "#00ff41"
+      },
+      {
+        "char": "｜",
         "color": "#00ff41"
       },
       {
@@ -24869,34 +24897,6 @@
       },
       {
         "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "／",
-        "color": "#00ff41"
-      },
-      {
-        "char": "｜",
         "color": "#00ff41"
       },
       {
