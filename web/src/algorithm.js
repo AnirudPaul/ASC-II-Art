@@ -156,6 +156,32 @@ export function pickChar(luminance, isEdge, angle, ramp, edges) {
   return ramp[idx];
 }
 
+function srgbToLinear(c) {
+  return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+}
+
+const LAB_XN = 0.95047;
+const LAB_YN = 1.0;
+const LAB_ZN = 1.08883;
+
+function fLab(t) {
+  const delta = 6 / 29;
+  return t > delta * delta * delta ? Math.cbrt(t) : t / (3 * delta * delta) + 4 / 29;
+}
+
+export function rgbToLab(r, g, b) {
+  const rl = srgbToLinear(r / 255);
+  const gl = srgbToLinear(g / 255);
+  const bl = srgbToLinear(b / 255);
+  const x = rl * 0.4124564 + gl * 0.3575761 + bl * 0.1804375;
+  const y = rl * 0.2126729 + gl * 0.7151522 + bl * 0.0721750;
+  const z = rl * 0.0193339 + gl * 0.1191920 + bl * 0.9503041;
+  const fx = fLab(x / LAB_XN);
+  const fy = fLab(y / LAB_YN);
+  const fz = fLab(z / LAB_ZN);
+  return [116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)];
+}
+
 function hexToRgb(hex) {
   const h = hex.replace("#", "");
   return [
@@ -171,11 +197,13 @@ export function pickColor(rgb, mode, foreground, palette) {
     if (!palette || palette.length === 0) {
       throw new Error("palette mode requires non-empty palette");
     }
+    const [tL, tA, tB] = rgbToLab(rgb[0], rgb[1], rgb[2]);
     let best = palette[0], bestDist = Infinity;
     for (const entry of palette) {
       const [r, g, b] = hexToRgb(entry);
-      const dr = rgb[0] - r, dg = rgb[1] - g, db = rgb[2] - b;
-      const d = dr * dr + dg * dg + db * db;
+      const [eL, eA, eB] = rgbToLab(r, g, b);
+      const dL = tL - eL, dA = tA - eA, dB = tB - eB;
+      const d = dL * dL + dA * dA + dB * dB;
       if (d < bestDist) {
         best = entry;
         bestDist = d;

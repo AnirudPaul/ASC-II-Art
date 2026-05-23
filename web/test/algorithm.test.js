@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { computeCellDims, cellLuminanceAndColor, sobelPerCell, pickChar, pickColor, convert, circularMeanAngleDeg } from "../src/algorithm.js";
+import { computeCellDims, cellLuminanceAndColor, sobelPerCell, pickChar, pickColor, convert, circularMeanAngleDeg, rgbToLab } from "../src/algorithm.js";
 
 describe("computeCellDims", () => {
   it("computes cell dims for square image at W=100", () => {
@@ -174,5 +174,28 @@ describe("sobelPerCell angle (circular mean)", () => {
     const { angle } = sobelPerCell(buf, 10, 10, 5, 5, 2, 2);
     expect(angle[0]).toBeGreaterThan(85);
     expect(angle[0]).toBeLessThan(95);
+  });
+});
+
+describe("rgbToLab", () => {
+  it("pure red ~ (53.24, 80.09, 67.20)", () => {
+    const [L, a, b] = rgbToLab(255, 0, 0);
+    expect(Math.abs(L - 53.24)).toBeLessThan(1.0);
+    expect(Math.abs(a - 80.09)).toBeLessThan(1.0);
+    expect(Math.abs(b - 67.20)).toBeLessThan(1.0);
+  });
+
+  it("white ~ (100, 0, 0)", () => {
+    const [L, a, b] = rgbToLab(255, 255, 255);
+    expect(Math.abs(L - 100)).toBeLessThan(0.5);
+    expect(Math.abs(a)).toBeLessThan(0.5);
+    expect(Math.abs(b)).toBeLessThan(0.5);
+  });
+});
+
+describe("pickColor LAB", () => {
+  it("muted olive picks muted palette entry over neon yellow", () => {
+    const palette = ["#fcee0a", "#9a9a3a"];
+    expect(pickColor([140, 140, 60], "palette", "#fff", palette)).toBe("#9a9a3a");
   });
 });
