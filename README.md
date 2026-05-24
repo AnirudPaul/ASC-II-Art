@@ -2,7 +2,7 @@
 
 > Turn any image — or your webcam — into ASCII art, live, in the browser.
 
-**[▶ Live Demo](https://arindam-paul.github.io/ASC-II-Art/)** &nbsp;|&nbsp; Python CLI + Web App &nbsp;|&nbsp; No ML, just maths
+**[▶ Live Demo](https://anirudpaul.github.io/ASC-II-Art/)** &nbsp;|&nbsp; Python CLI + Web App &nbsp;|&nbsp; No ML, just maths
 
 ---
 
